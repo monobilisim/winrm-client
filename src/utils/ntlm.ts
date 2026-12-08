@@ -1,3 +1,4 @@
+/// <reference path="../types/js-md4.d.ts" />
 /**
  * Self-contained NTLMv2 implementation (no ntlm-client dependency).
  * Covers Type 1 (Negotiate), Type 2 (Challenge) decoding with AV_PAIR parsing,

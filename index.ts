@@ -2,7 +2,7 @@ import * as Shell from './src/shell';
 import * as Command from './src/command';
 import { createLogger } from './src/utils/logger';
 import { monitorCommandOutput } from './src/interactive';
-import {
+import type {
   CommandParams,
   InteractiveCommandParams,
   InteractivePromptOutput,

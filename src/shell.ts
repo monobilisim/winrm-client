@@ -1,7 +1,7 @@
 import { XMLBuilder } from 'fast-xml-parser';
 import { getSoapHeaderRequest } from './base-request';
 import { sendHttp } from './utils/http';
-import { CreateShellResponse, WinRMParams } from './types';
+import type { CreateShellResponse, WinRMParams } from './types';
 import { checkForSoapFault, extractShellId } from './utils/xml-parser';
 import { createLogger } from './utils/logger';
 

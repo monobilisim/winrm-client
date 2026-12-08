@@ -5,6 +5,6 @@ declare module 'js-md4' {
     arrayBuffer(): ArrayBuffer;
   }
 
-  function create(): Md4;
-  export default { create };
+  const md4: { create(): Md4 };
+  export default md4;
 }

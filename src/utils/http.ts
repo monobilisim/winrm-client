@@ -3,7 +3,7 @@ import * as http from 'http';
 import * as https from 'https';
 import * as ntlm from './ntlm';
 import { createLogger } from './logger';
-import { SoapEnvelope, AuthMethod } from '../types';
+import type { SoapEnvelope, AuthMethod } from '../types';
 import { parseUsername, createBasicAuth } from './auth';
 
 type HttpModule = typeof http | typeof https;

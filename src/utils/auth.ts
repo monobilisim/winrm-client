@@ -1,4 +1,4 @@
-import { AuthMethod, ParsedUsername } from '../types';
+import type { AuthMethod, ParsedUsername } from '../types';
 
 /**
  * Parse a username to detect its format and extract domain/user components.

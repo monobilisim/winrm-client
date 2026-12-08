@@ -1,7 +1,7 @@
 import { XMLBuilder } from 'fast-xml-parser';
 import { getSoapHeaderRequest } from './base-request';
 import { sendHttp } from './utils/http';
-import {
+import type {
   CommandParams,
   CommandResponse,
   ReceiveResponse,

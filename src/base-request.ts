@@ -1,5 +1,5 @@
 import { v5 as uuidv5 } from 'uuid';
-import { SoapHeaderParams, SoapHeader } from './types';
+import type { SoapHeaderParams, SoapHeader } from './types';
 
 export function getSoapHeaderRequest(params: SoapHeaderParams): SoapHeader {
   if (!params.message_id) {

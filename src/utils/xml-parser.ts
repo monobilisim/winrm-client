@@ -1,4 +1,4 @@
-import { CreateShellResponse, SendInputResponse } from '../types';
+import type { CreateShellResponse, SendInputResponse } from '../types';
 
 // Dynamic XML value extractor
 export function extractValue(obj: unknown, path: string): unknown {
